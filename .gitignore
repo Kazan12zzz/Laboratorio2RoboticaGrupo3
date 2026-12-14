@@ -1,0 +1,13 @@
+# Archivos autogenerados y respaldos de PolyScope (solo se versionan los .urp)
+programs/*.old*
+programs/*.txt
+programs/*.script
+programs/default.installation
+programs/default.variables
+programs/programs.UR3
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+*.swp
+*~

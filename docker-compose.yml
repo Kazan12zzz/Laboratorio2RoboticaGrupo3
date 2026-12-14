@@ -1,0 +1,17 @@
+services:
+  ursim:
+    image: universalrobots/ursim_e-series:latest
+    container_name: ursim_ur3e
+    environment:
+      - ROBOT_MODEL=UR3
+    ports:
+      - "5900:5900"         # VNC cliente nativo
+      - "6080:6080"         # noVNC (Teach Pendant PolyScope en navegador)
+      - "29999:29999"       # Dashboard Server
+      - "30001:30001"       # Primary Interface
+      - "30002:30002"       # Secondary Interface
+      - "30003:30003"       # Real-Time Interface
+      - "30004:30004"       # RTDE (usado por ur_robot_driver en ROS 2)
+    volumes:
+      - ./programs:/ursim/programs
+    restart: unless-stopped
